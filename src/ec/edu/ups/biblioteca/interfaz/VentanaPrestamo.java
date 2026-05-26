@@ -218,3 +218,4 @@ public class VentanaPrestamo implements ActionListener, KeyListener, WindowListe
     @Override public void windowActivated(WindowEvent e) {}
     @Override public void windowDeactivated(WindowEvent e) {}
 }
+
