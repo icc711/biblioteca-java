@@ -19,13 +19,13 @@ public class Libro{
     private String genero;
     private int numEjemplares;
     
-    //AGRAGACION:
+    //AGREGACION:
     //UN libro tiene autores pero no hay autor sin libro:
     private ArrayList<Autor> autores;
     //COMPOSICION:
     //un libro tiene ejemplares:
     private ArrayList<EjemplarLibro> ejemplares;
-    //Constructor vacio 
+    //Constructor  
     public Libro() {
         autores = new ArrayList<>();
         ejemplares = new ArrayList<>();
@@ -131,4 +131,4 @@ public class Libro{
     }
 
         
-}
+} 
