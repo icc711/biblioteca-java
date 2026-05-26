@@ -49,6 +49,7 @@ public class Libro{
            ejemplares.add(new EjemplarLibro(titulo.substring(0, 3).toUpperCase() + 1, "Disponible", "Estante - " + i));
        }
     }
+
     
     public EjemplarLibro getEjemplarDisponible() {
     for (EjemplarLibro e : ejemplares) {

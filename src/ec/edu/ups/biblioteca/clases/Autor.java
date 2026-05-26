@@ -28,6 +28,7 @@ public class Autor {
         this.fechadeNac = fechadeNac;
         this.titulos = new ArrayList<>();
     }
+
     
     public List<String> buscarTitulo(){
         return titulos;
